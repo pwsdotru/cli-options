@@ -41,6 +41,12 @@
       "@test"
     ]
   },
+  "scripts-descriptions": {
+    "test": "Run phpunit test",
+    "style:check": "Check code style",
+    "style:fix": "Fix code style",
+    "analyse": "Analyse with phpstan"
+  },
   "config": {
     "allow-plugins": {
       "phpstan/extension-installer": true
